@@ -1,100 +1,36 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Apuntes — Índice</title>
-  <link rel="stylesheet" href="../style/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apuntes — Victor Aracil</title>
+  <meta name="description" content="Apuntes y ejercicios del ciclo DAM, organizados por asignatura y tema.">
+  <meta name="theme-color" content="#070d0b">
   <link rel="icon" href="../logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="../style/style.css">
 </head>
 <body>
-  <header>
-    <div class="site-brand">
-      <img src="../logo.jpg" alt="Logo Victor Aracil" class="site-logo">
-      <h1 class="site-title">Apuntes</h1>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../index.html"><img src="../logo.jpg" alt=""><span>~/</span>victor-aracil</a>
+      <nav class="site-nav" aria-label="Secciones"><ul><li><a href="../../index.html#sobre-mi">Sobre mí</a></li><li><a href="../../index.html#proyectos">Proyectos</a></li><li><a href="../../index.html#stack">Stack</a></li><li><a href="../../index.html#formacion">Formación</a></li><li><a href="index.html">Apuntes</a></li><li><a href="../../index.html#contacto">Contacto</a></li></ul></nav>
     </div>
-    <nav>
-      <ul>
-        <li><a href="../about.html">Quién soy</a></li>
-        <li><a href="../skills.html">Competencias</a></li>
-        <li><a href="../projects.html">Proyectos</a></li>
-        <li><a href="index.html">Apuntes</a></li>
-        <li><a href="../cv.html">CV</a></li>
-        <li><a href="../contact.html">Contacto</a></li>
-      </ul>
-    </nav>
   </header>
-
-  <main>
-    <section>
-      <h2>Índice de Apuntes</h2>
-      <p class="muted">Listado de apuntes.</p>
-
-      <div id="notes-list" class="notes-container" aria-live="polite"></div>
-
-      <template id="note-template">
-        <a class="note-card" href="#">
-          <h4 class="note-title">Título</h4>
-          <p class="note-desc">Descripción</p>
-          <div class="note-meta muted" style="margin-top:.6rem;font-size:.85rem;">Estado: <span class="note-status">?</span></div>
-        </a>
-      </template>
-
-    </section>
+  <main class="page">
+    <div class="container">
+      <a class="back" href="../../index.html">← Inicio</a>
+      <h1>Apuntes y ejercicios</h1>
+      <p class="muted" style="max-width:42rem">Todo lo que hice en 1º de DAM, ordenado por asignatura y tema en un repositorio público. Cada asignatura tiene su teoría, mis ejercicios y prácticas, y los exámenes.</p>
+      <div class="notes-grid">
+        <div class="note"><h3>Programación (C#)</h3><p>Tipos de datos, POO, colecciones, ficheros, Windows Forms y acceso a MySQL.</p><a class="mono" style="font-size:.85rem" href="https://github.com/Victoraracil/1_DAM/tree/main/01_Programacion_CSharp" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
+        <div class="note"><h3>Bases de Datos</h3><p>Modelo E-R, modelo relacional, SQL (DDL y DML) y PL/SQL sobre Oracle.</p><a class="mono" style="font-size:.85rem" href="https://github.com/Victoraracil/1_DAM/tree/main/02_Bases_de_Datos" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
+        <div class="note"><h3>Entornos de Desarrollo</h3><p>UML, Git, Java orientado a objetos, patrones de diseño y tests.</p><a class="mono" style="font-size:.85rem" href="https://github.com/Victoraracil/1_DAM/tree/main/03_Entornos_de_Desarrollo" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
+        <div class="note"><h3>Lenguaje de Marcas</h3><p>HTML, CSS, Bootstrap, JavaScript, PHP y XML.</p><a class="mono" style="font-size:.85rem" href="https://github.com/Victoraracil/1_DAM/tree/main/04_Lenguaje_de_Marcas" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
+        <div class="note"><h3>Sistemas Informáticos</h3><p>Hardware, redes y subnetting, administración de Linux y scripting.</p><a class="mono" style="font-size:.85rem" href="https://github.com/Victoraracil/1_DAM/tree/main/05_Sistemas_Informaticos" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
+        <div class="note"><h3>Inglés</h3><p>Reading, grammar y proyectos como el escape room tecnológico.</p><a class="mono" style="font-size:.85rem" href="https://github.com/Victoraracil/1_DAM/tree/main/07_Ingles" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
+      </div>
+    </div>
   </main>
-
-  <footer>
-    <p>© 2025 Victor Aracil</p>
-  </footer>
-
-  <script>
-  (function(){
-    const subjects = [
-      {file: 'bases-de-datos.html', title: 'Bases de Datos', desc: 'Modelos, SQL, normalización y prácticas'},
-      {file: 'csharp.html', title: 'C#', desc: 'Sintaxis, LINQ, programación orientada a objetos'},
-      {file: 'java.html', title: 'Java', desc: 'JVM, clases, colecciones y ejemplos prácticos'},
-      {file: 'ingles.html', title: 'Inglés', desc: 'Vocabulario técnico y lectura técnica'},
-      {file: 'python.html', title: 'Python', desc: 'Sintaxis, scripts y módulos comunes'},
-      {file: 'html-css.html', title: 'HTML y CSS', desc: 'Maquetación, accesibilidad y responsive'},
-      {file: 'javascript.html', title: 'JavaScript', desc: 'DOM, event loop y buenas prácticas'},
-      {file: 'php.html', title: 'PHP', desc: 'Servidor, formularios y conexión a bases de datos'}
-    ];
-
-    const list = document.getElementById('notes-list');
-    const tpl = document.getElementById('note-template');
-
-    // Render all cards; if HTTP server available, check existence and update status
-    subjects.forEach(s => {
-      const node = tpl.content.cloneNode(true);
-      const a = node.querySelector('a');
-      a.href = s.file;
-      node.querySelector('.note-title').textContent = s.title;
-      node.querySelector('.note-desc').textContent = s.desc;
-      const statusEl = node.querySelector('.note-status');
-      statusEl.textContent = 'comprobando...';
-      list.appendChild(node);
-
-      // Try to check file availability when served over HTTP. If fetch fails (e.g. file://), still show link.
-      fetch(s.file, { method: 'HEAD' }).then(resp => {
-        const cards = Array.from(list.querySelectorAll('.note-card'));
-        const match = cards.find(c=> c.getAttribute('href') === s.file);
-        if (resp.ok && match) {
-          match.querySelector('.note-status').textContent = 'disponible';
-        } else if (match) {
-          match.querySelector('.note-status').textContent = 'no disponible';
-          match.classList.add('muted');
-        }
-      }).catch(()=>{
-        // Could be file:// or blocked; still show link but mark unknown
-        const cards = Array.from(list.querySelectorAll('.note-card'));
-        const match = cards.find(c=> c.getAttribute('href') === s.file);
-        if (match) match.querySelector('.note-status').textContent = 'por comprobar (archivo local o file://)';
-      });
-    });
-
-    // small nav active marker
-    const navLinks = document.querySelectorAll('nav a'); navLinks.forEach(a=>{ if (a.href.includes(location.pathname.split('/').pop())) a.classList.add('active'); });
-  })();
-  </script>
+  <footer class="site-footer"><div class="container"><span>© 2026 Victor Aracil</span><span>Hecho a mano · sin rastreadores</span></div></footer>
 </body>
 </html>

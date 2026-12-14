@@ -1,47 +1,34 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV — Portfolio</title>
-    <link rel="stylesheet" href="style/style.css">
-        <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum — Victor Aracil</title>
+  <meta name="description" content="Currículum de Victor Aracil.">
+  <meta name="theme-color" content="#070d0b">
+  <link rel="icon" href="logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-    <header>
-        <div class="site-brand">
-            <img src="logo.jpg" alt="Logo Victor Aracil" class="site-logo">
-            <h1 class="site-title">CV</h1>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="about.html">Quién soy</a></li>
-                <li><a href="skills.html">Competencias</a></li>
-                <li><a href="projects.html">Proyectos</a></li>
-                <li><a href="apuntes/index.html">Apuntes</a></li>
-                <li><a href="cv.html">CV</a></li>
-                <li><a href="contact.html">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <section>
-        <h2>CV</h2>
-        <p>Puedes descargar mi currículum en formato PDF:</p>
-        <a href="cv.pdf" class="btn" download>Descargar CV</a>
-    </section>
-
-    <footer>
-        <p>© 2025 Victor Aracil — Portfolio Personal</p>
-    </footer>
-
-    <script>
-    (function(){
-        const navLinks = document.querySelectorAll('nav a');
-        navLinks.forEach(a => {
-            if (a.href.includes(location.pathname.split('/').pop())) a.classList.add('active');
-        });
-    })();
-    </script>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html"><img src="logo.jpg" alt=""><span>~/</span>victor-aracil</a>
+      <nav class="site-nav" aria-label="Secciones"><ul><li><a href="../index.html#sobre-mi">Sobre mí</a></li><li><a href="../index.html#proyectos">Proyectos</a></li><li><a href="../index.html#stack">Stack</a></li><li><a href="../index.html#formacion">Formación</a></li><li><a href="apuntes/index.html">Apuntes</a></li><li><a href="../index.html#contacto">Contacto</a></li></ul></nav>
+    </div>
+  </header>
+  <main class="page">
+    <div class="container">
+      <a class="back" href="../index.html">← Inicio</a>
+      <h1>Currículum</h1>
+      <div class="prose">
+        <p>Desarrollador multiplataforma con base en C#/.NET, titulado en DAM y con interés por la ciberseguridad. Tienes el resumen en la <a href="../index.html#formacion">sección de formación</a> y el detalle en PDF.</p>
+      </div>
+      <div class="actions" style="margin-top:1.5rem">
+        <a class="btn btn-primary" href="cv.pdf" download>Descargar CV (PDF)</a>
+        <a class="btn" href="../index.html#contacto">Contactar</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container"><span>© 2026 Victor Aracil</span><span>Hecho a mano · sin rastreadores</span></div></footer>
 </body>
 </html>

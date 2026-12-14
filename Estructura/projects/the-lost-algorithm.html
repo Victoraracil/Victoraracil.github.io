@@ -1,51 +1,36 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>The Lost Algorithm — Proyecto</title>
-  <link rel="stylesheet" href="../style/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lost Algorithm — Victor Aracil</title>
+  <meta name="description" content="Escape room digital con puzzles lógicos.">
+  <meta name="theme-color" content="#070d0b">
   <link rel="icon" href="../logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="../style/style.css">
 </head>
 <body>
-  <header>
-    <div class="site-brand">
-  <img src="../logo.jpg" alt="Logo Victor Aracil" class="site-logo">
-      <h1 class="site-title">Victor Aracil</h1>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../../index.html"><img src="../logo.jpg" alt=""><span>~/</span>victor-aracil</a>
+      <nav class="site-nav" aria-label="Secciones"><ul><li><a href="../../index.html#sobre-mi">Sobre mí</a></li><li><a href="../../index.html#proyectos">Proyectos</a></li><li><a href="../../index.html#stack">Stack</a></li><li><a href="../../index.html#formacion">Formación</a></li><li><a href="../apuntes/index.html">Apuntes</a></li><li><a href="../../index.html#contacto">Contacto</a></li></ul></nav>
     </div>
-    <nav>
-      <ul>
-        <li><a href="../about.html">Quién soy</a></li>
-        <li><a href="../skills.html">Competencias</a></li>
-  <li><a href="../projects.html">Proyectos</a></li>
-  <li><a href="../apuntes/index.html">Apuntes</a></li>
-  <li><a href="../cv.html">CV</a></li>
-  <li><a href="../contact.html">Contacto</a></li>
-      </ul>
-    </nav>
   </header>
-
-  <main>
-    <section>
-      <h2>The Lost Algorithm</h2>
-      <img src="../assets/projects/the-lost-algorithm.svg" alt="The Lost Algorithm" style="width:100%;max-width:800px;border-radius:8px;display:block;margin:0 auto 1rem;">
-      <p>Juego de tipo "escape room" digital con historia y retos lógicos. Implementado con HTML/CSS/JS, incluye:</p>
-      <ul>
-        <li>Puzzles interactivos y pistas encadenadas</li>
-        <li>Control de estado para avanzar entre habitaciones</li>
-        <li>Pequeña lógica algorítmica integrada en acertijos</li>
-      </ul>
-      <p>El proyecto muestra interés por el diseño de niveles y la creación de mecánicas de juego. Puede adaptarse para incluir un backend de puntuaciones o más contenido multimedia.</p>
-      <p><a class="btn" href="../projects.html">← Volver a Proyectos</a></p>
-    </section>
+  <main class="page">
+    <div class="container">
+      <a class="back" href="../../index.html#proyectos">← Volver a proyectos</a>
+      <h1>The Lost Algorithm</h1>
+      <div class="chips"><span class="chip">HTML/CSS</span><span class="chip">JavaScript</span><span class="chip">Game design</span></div>
+      
+      <div class="prose">
+        <p>Escape room digital con historia propia en el que cada sala es un reto lógico. Está hecho con HTML, CSS y JavaScript, sin librerías.</p>
+        <h2>Qué incluye</h2>
+        <ul><li>Puzzles interactivos con pistas encadenadas</li><li>Control de estado para avanzar entre salas</li><li>Acertijos basados en pequeños algoritmos</li><li>Narrativa que guía al jugador</li></ul>
+        <p>Me sirvió para practicar el diseño de niveles y de mecánicas de juego. Se podría ampliar con un backend de puntuaciones o con más contenido multimedia.</p>
+      </div>
+      <div class="actions" style="margin-top:2rem"><a class="btn" href="../../index.html#proyectos">Más proyectos</a></div>
+    </div>
   </main>
-
-  <footer>
-    <p>© 2025 Victor Aracil</p>
-  </footer>
-
-  <script>
-  (function(){ const navLinks = document.querySelectorAll('nav a'); navLinks.forEach(a=>{ if (a.href.includes(location.pathname.split('/').pop())) a.classList.add('active'); }); })();
-  </script>
+  <footer class="site-footer"><div class="container"><span>© 2026 Victor Aracil</span><span>Hecho a mano · sin rastreadores</span></div></footer>
 </body>
 </html>
